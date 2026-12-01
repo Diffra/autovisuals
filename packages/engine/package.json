@@ -57,9 +57,9 @@
     "clean": "cargo clean && rm -f index.js index.d.ts *.node"
   },
   "devDependencies": {
-    "@napi-rs/cli": "3.10.12",
-    "@types/node": "^26.6.6",
+    "@napi-rs/cli": "3.11.1",
+    "@types/node": "^26.6.11",
     "typescript": "^7.0.2",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.2"
   }
 }
